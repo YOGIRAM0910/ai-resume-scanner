@@ -1,0 +1,34 @@
+body{
+  background:#020617;
+  color:white;
+  font-family:Arial;
+}
+
+.container{
+  width:450px;
+  margin:80px auto;
+  background:#1e293b;
+  padding:20px;
+  border-radius:10px;
+}
+
+textarea{
+  width:100%;
+  height:120px;
+  margin-top:10px;
+  padding:10px;
+}
+
+button{
+  width:100%;
+  margin-top:10px;
+  padding:10px;
+  background:#22c55e;
+  border:none;
+  font-size:16px;
+  cursor:pointer;
+}
+
+#output{
+  margin-top:15px;
+}

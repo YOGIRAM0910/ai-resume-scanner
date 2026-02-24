@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Resume Keyword Scanner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>AI Resume Keyword Scanner</h1>
+
+  <textarea id="resume" placeholder="Paste Resume Here"></textarea>
+  <textarea id="job" placeholder="Paste Job Description Here"></textarea>
+
+  <button onclick="analyze()">Analyze Match</button>
+
+  <div id="output">
+    <p id="percentage"></p>
+    <p id="matched"></p>
+    <p id="missing"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
